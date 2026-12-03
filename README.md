@@ -104,16 +104,16 @@
 ## 💻 Coding Profiles
 
 <p align="left">
-<a href="https://leetcode.com/">
+<a href="https://leetcode.com/u/kit28ada006/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
-<a href="https://www.geeksforgeeks.org/">
+<a href="https://www.geeksforgeeks.org/profile/aiswariya4rcc">
 <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
 </a>
-<a href="https://www.codechef.com/">
+<a href="https://www.codechef.com/users/kit28ada006">
 <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
-<a href="https://codeforces.com/">
+<a href="[https://codeforces.com/profile/Aiswariya_02">
 <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"/>
 </a>
 </p>
